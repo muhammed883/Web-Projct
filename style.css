@@ -222,11 +222,8 @@ textarea{
     outline:none;
 }
 
-input:focus,
-select:focus,
-textarea:focus{
-    border:1px solid #00ff88;
-}
+
+
 
 textarea{
     resize:none;
