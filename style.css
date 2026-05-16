@@ -142,7 +142,6 @@ nav ul li a:hover{
 .stats{
     display:flex;
     justify-content:space-around;
-    align-items:center;
     padding:80px 40px;
     background:#111;
     flex-wrap:wrap;
@@ -162,12 +161,10 @@ nav ul li a:hover{
 /* THREATS PAGE */
 
 .threat-container{
-    display:flex;
     min-height:100vh;
 }
 
 .threat-content{
-    flex:1;
     padding:40px;
 }
 
